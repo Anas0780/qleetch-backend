@@ -7,7 +7,7 @@ const app = express();
 const server = http.createServer(app);
 const io = socketIo(server, {
   cors: {
-    origin: "https://qleetch.vercel.app", // ← غيّر إلى دومينك لاحقاً
+    origin: "https://qleetch-frontend.vercel.app/", // ← غيّر إلى دومينك لاحقاً
     methods: ["GET", "POST"]
   }
 });
